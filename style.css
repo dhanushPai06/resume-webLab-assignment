@@ -1,0 +1,28 @@
+:root{--bg:#f7f8fa;--card:#fff;--ink:#1d2433;--muted:#5d6678;--accent:#1f5eff;--line:#dde2ea}
+body.dark{--bg:#12161f;--card:#1b2130;--ink:#e8ecf4;--muted:#9aa5ba;--accent:#6c9bff;--line:#2c3447}
+body.dark th,body.dark .tag{background:#3b5bdb;color:#fff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Segoe UI",Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+nav{display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding:12px 24px;background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0}
+nav a{color:var(--ink);text-decoration:none;padding:6px 14px;border-radius:6px}
+nav a:hover,nav a.active{background:var(--accent);color:#fff}
+nav button{margin-left:auto;border:1px solid var(--line);background:none;color:var(--ink);padding:6px 12px;border-radius:6px;cursor:pointer}
+main{max-width:900px;margin:32px auto;padding:0 20px}
+.hero{display:flex;gap:28px;align-items:center;flex-wrap:wrap}
+.avatar{width:140px;height:140px;border-radius:50%;background:var(--accent);color:#fff;font-size:3rem;display:flex;align-items:center;justify-content:center}
+h1{margin:0 0 4px;font-size:2.2rem}h2{border-bottom:2px solid var(--accent);padding-bottom:4px;margin-top:32px}
+.muted{color:var(--muted)}
+section.box{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 22px 18px;margin-bottom:18px}
+table{width:100%;border-collapse:collapse;background:var(--card)}
+th,td{border:1px solid var(--line);padding:9px 12px;text-align:left}
+th{background:var(--accent);color:#fff}
+.tag{display:inline-block;background:var(--accent);color:#fff;border-radius:14px;padding:2px 12px;margin:3px;font-size:.9rem}
+footer{text-align:center;padding:24px;color:var(--muted)}
+@media print {
+  body{background:#fff;color:#000;padding:0}
+  nav,#themeBtn,.no-print{display:none!important}
+  section.box{border:none;box-shadow:none}
+  th{background:#000!important;color:#fff!important}
+  .tag{background:#000!important;color:#fff!important;border:1px solid #000}
+}
+@media(max-width:600px){h1{font-size:1.6rem}}
